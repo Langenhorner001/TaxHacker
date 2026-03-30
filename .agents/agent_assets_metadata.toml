@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "CPdh3h6Iseingw2iRdXl6"
+uri = "file://README.md"
+type = "text"
+title = "TaxHacker Telegram Bot — README.md"
